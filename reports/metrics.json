@@ -1,0 +1,38 @@
+{
+  "final_model": {
+    "name": "GradientBoostingRegressor",
+    "params": {
+      "learning_rate": 0.05,
+      "max_depth": 2,
+      "n_estimators": 100
+    },
+    "test": {
+      "mae": 13.209,
+      "rmse": 17.055,
+      "r2": 0.528
+    },
+    "baseline_test": {
+      "mae": 24.438,
+      "rmse": 29.497,
+      "r2": -0.412
+    }
+  },
+  "cv_search": {
+    "cv": "GroupKFold by country",
+    "folds": 5,
+    "candidates": 31,
+    "total_fits": 155,
+    "scoring": "MAE (selection), R2 (recorded)",
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 2,
+      "n_estimators": 100
+    },
+    "best_cv_mae": 6.437
+  },
+  "leave_one_country_out": {
+    "mae": 7.083,
+    "rmse": 9.629,
+    "r2": 0.836
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "saved_at_utc": "2026-12-12T08:47:40+00:00",
+  "scikit_learn_version": "1.9.1",
+  "numpy_version": "2.5.3",
+  "pipeline_steps": [
+    "preprocess",
+    "model"
+  ],
+  "final_model": "GradientBoostingRegressor",
+  "file": "venturemap_model.joblib"
+}
